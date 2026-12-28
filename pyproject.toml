@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conversion-tracking-crm-reconciliation-kit"
+version = "0.1.0"
+description = "Reconcile ad-platform conversion reports against CRM closed outcomes, explaining every dollar of the gap by a named cause (synthetic data only)."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["crm_reconciliation"]
