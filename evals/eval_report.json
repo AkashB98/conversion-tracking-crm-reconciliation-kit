@@ -1,0 +1,57 @@
+{
+  "cases": [
+    {
+      "detail": "dataset md5 pinned at 4b97be7dc2a2ce14c0808a0ee55f5b70",
+      "id": "E1_generator_determinism",
+      "passed": true
+    },
+    {
+      "detail": "platform 202000, CRM 168700, gap +33300 cents",
+      "id": "E2_headline_totals",
+      "passed": true
+    },
+    {
+      "detail": "dup +26000, outside +20500, click-vs-order +5500, timezone 0, missing -25500",
+      "id": "E3_per_cause_signed",
+      "passed": true
+    },
+    {
+      "detail": "explained 26500 + residual = gap 33300",
+      "id": "E4_gap_fully_accounted",
+      "passed": true
+    },
+    {
+      "detail": "residual +6800 == planted unknown value delta; no rule catches it",
+      "id": "E5_residual_is_the_unknown_cause",
+      "passed": true
+    },
+    {
+      "detail": "timezone gross 11500 moved between days, net 0 overall",
+      "id": "E6_timezone_nets_to_zero",
+      "passed": true
+    },
+    {
+      "detail": "duplicated outside-window event: extra copy = duplicate, first copy = outside_window, never both",
+      "id": "E7_fixed_order_no_double_count",
+      "passed": true
+    },
+    {
+      "detail": "negative missing-upload cause reported signed; it partially cancels the positive causes in the net",
+      "id": "E8_signed_not_net_only",
+      "passed": true
+    },
+    {
+      "detail": "check exits 1 at default threshold, 0 at residual tolerance, demo exits 0",
+      "id": "E9_cli_check_gate",
+      "passed": true
+    },
+    {
+      "detail": "all money is int cents, no floats",
+      "id": "E10_integer_cents_everywhere",
+      "passed": true
+    }
+  ],
+  "evals_failed": 0,
+  "evals_passed": 10,
+  "evals_total": 10
+}
